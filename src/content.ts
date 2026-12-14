@@ -161,7 +161,7 @@ export const PROJECTS = [
     rejects: [] as string[],
     chips: ["Turnos y PIN", "Inventario", "Factura electrónica", "Tienda en línea", "Varios negocios", "PWA", "NestJS", "React"],
     role: "",
-    link: null,
+    link: { label: "Ver el sitio", href: "https://vyxa.org/" },
   },
   {
     name: "Mako",
